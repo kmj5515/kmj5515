@@ -89,12 +89,8 @@
 
 ## 💼 Career
 
-### 🏢 `2023.03 ~ Present` Smilegate Entertainment
-<!-- TODO: 담당 업무 2~3줄. 예) 게임 클라이언트 개발 (엔진) · 맡은 시스템 · 대표 성과(수치) -->
-- 사내 공모전 선정 프로젝트 2종 STOVE 데모 출시 ([🎤 STOVE 출시 프로젝트](#-stove-출시-프로젝트))
-
-### 🏢 `2022.01 ~ 2023.03` Supertree
-<!-- TODO: 담당 업무 2~3줄. 예) Roblox 메타버스 월드 개발 (Lua) · 실시간 멀티플레이 · 라이브 운영 -->
+- 🏢 **Smilegate Entertainment** `2023.03 ~ Present` · 게임 클라이언트 개발 · 사내 공모전 선정 프로젝트 2종 STOVE 데모 출시 ([↓](#-stove-출시-프로젝트))
+- 🏢 **Supertree** `2022.01 ~ 2023.03` · Roblox 월드 개발 (Lua) · 라이브 서비스 4종 ([↓](#-roblox-projects))
 
 ---
 

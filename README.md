@@ -103,6 +103,7 @@
 | | 프로젝트 | 엔진 | 핵심 | 빌드 |
 |---|---|---|---|---|
 | 🔫 | [MultiFPS](#-multifps--5대5-라운드제-전술-fps) | UE 5.8 · C++ | 멀티플레이 · GAS · 지연 보상 · 봇 AI | [Windows](https://drive.google.com/file/d/1kTaGOsTUNTDEDKnJMgpmne75O1hIYmuY/view?usp=drive_link) |
+| 🎯 | [LastFPS](#-lastfps--pve-루터슈터-팀-프로젝트) | UE 5.7 · C++ | 팀 프로젝트(2인) · GAS 전투 · 데이터 기반 콘텐츠 · 개발 툴 | — |
 | 🏘️ | [SandBox](#️-sandbox--4인-협동-샌드박스와-기반-시스템) | Unity 6 · C# | 기반 시스템 설계 · UPM 패키지 · Wwise · 협동 네트워크 | [Windows](https://drive.google.com/file/d/1zom3HB_DupVv8oHwekiU8-r_CY-1HXVC/view?usp=drive_link) |
 | 🔊 | [Organic Reverb](#-organic-reverb-system) | UE 5.8 · C++17 | 물리 기반 실시간 공간 음향 | — |
 
@@ -130,6 +131,29 @@
 - 🛠️ **에디터 Python 파이프라인** — 맵 · 요원 초상화 · 무기 수치표를 스크립트로 재생성, 수치표로 TTK를 계산해 밸런스 조정
 
 📂 [GitHub](https://github.com/kmj5515/Unreal_Project_MultiFPS) · 📐 [Architecture](https://github.com/kmj5515/Unreal_Project_MultiFPS/blob/main/Docs/Architecture.md) · 🤝 [AI와 함께 개발하며 알게 된 것](https://github.com/kmj5515/Unreal_Project_MultiFPS/blob/main/Docs/AIWorkNotes.md)
+
+---
+
+### 🎯 LastFPS — PvE 루터슈터 (팀 프로젝트)
+**언리얼 엔진 5.7 C++ · GAS 기반 3인칭 PvE 루터슈터** · 팀 프로젝트(프로그래머 2명) · 전투 · 캐릭터 · 월드 · 개발 툴 담당
+
+<p>
+<img src="https://img.shields.io/badge/Unreal_Engine_5.7-313131?style=flat&logo=unrealengine&logoColor=white"/>
+<img src="https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white"/>
+<img src="https://img.shields.io/badge/GAS-313131?style=flat"/>
+<img src="https://img.shields.io/badge/CommonUI-313131?style=flat"/>
+<img src="https://img.shields.io/badge/Tests-Automation_10-2E7D32?style=flat"/>
+</p>
+
+허브에서 장비를 정비하고, 퀘스트를 받아 던전 인카운터와 보스를 잡고, 결과와 전리품을 받는 한 판이 처음부터 끝까지 돈다.
+
+- ⚔️ **단일 데미지 진입점** — 무기 · 스킬 · 환경 피해가 모두 한 함수를 지나고, 쿨다운의 기준은 GE 클래스가 아니라 DataTable
+- 🧩 **조합형 투사체** — 단일타격 · 광역 · 연쇄 충돌 규칙을 에디터에서 조립. 새 스킬 대부분이 C++ 변경 0줄
+- 🗂️ **데이터 기반 3계층** — 에셋 구성(Definition) / 밸런스 수치(DataTable) / 런타임 상태(Subsystem)를 분리하고 Gameplay Tag로 연결. Excel → CSV → DataTable 파이썬 툴 3종 + 왕복 검증
+- ⚡ **히치 제거** — 소프트 참조 + 비동기 로딩. 콘텐츠가 준비되지 않은 스폰은 버리지 않고 미뤘다가 재개, 투사체 · 이펙트 · 적은 풀링
+- 🛠️ **개발 도구** — Slate 기반 GAS 인스펙터, 자동화 테스트 10건, 데디케이티드 서버 빌드 · 배포 자동화
+
+📂 [GitHub](https://github.com/kmj5515/Unreal_Project_FPS_LAST)
 
 ---
 
@@ -193,6 +217,14 @@
 - 🧪 **검증** — 엔진 독립 Core + Unreal 어댑터. 엔진에 붙이기 전 콘솔 검증으로 설계 초안 결함 4건을 수치로 찾아 수정
 
 📂 [GitHub](https://github.com/kmj5515/organic-reverb-ue5) · 📐 [설계 문서](https://github.com/kmj5515/organic-reverb-ue5/blob/main/Docs/architecture-design.md) · 📖 [음향 기초 학습 노트](https://github.com/kmj5515/organic-reverb-ue5/blob/main/Docs/acoustics-fundamentals.md)
+
+---
+
+### 🧪 Side Projects
+| | Project | 내용 |
+|---|---|---|
+| 🧩 | [MyGift](https://github.com/kmj5515/Unity_Project_Valley) | Unity 6 · 착시 길찾기 퍼즐 20스테이지. 등각 투영에서 화면상 같은 자리에 겹치는 길끼리 이어 주는 길 그래프로 "이어져 보이면 걸을 수 있는" 길을 구현. 레벨 · 메시 · UI 모두 코드로 조립 |
+| 🎨 | [sprite-recolor](https://github.com/kmj5515/sprite-recolor) | Python · 외곽선과 셀 셰이딩 단계는 유지한 채 몸 · 눈 같은 부위의 색만 바꾸는 스프라이트 리컬러 툴 (GUI 제공) |
 
 ---
 
